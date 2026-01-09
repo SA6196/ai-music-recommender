@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Database
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+backend/.env
+backend/__pycache__
+backend/app.db
